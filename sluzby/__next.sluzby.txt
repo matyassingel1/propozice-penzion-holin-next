@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[19530,["/propozice-penzion-holin-next/_next/static/chunks/0539o.3ngh3m3.js","/propozice-penzion-holin-next/_next/static/chunks/0g3g4i8wb2c.a.js"],"default"]
+3:I[20348,["/propozice-penzion-holin-next/_next/static/chunks/0539o.3ngh3m3.js","/propozice-penzion-holin-next/_next/static/chunks/0g3g4i8wb2c.a.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"qPbK9ymIi20V34rxipCFc"}
